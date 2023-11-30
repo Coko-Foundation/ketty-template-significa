@@ -4,7 +4,11 @@
   "author": "Agathe Baëz",
   "license": "MIT",
   "platform": "ketida",
+  "thumbnailFile": "significa.png",
   "target": {
+    "epub": {
+      "file": "significa-epub.css"
+    },
     "pagedjs": [
       {
         "trimSize": "8.5x11",
