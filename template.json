@@ -5,6 +5,9 @@
   "license": "MIT",
   "platform": "ketida",
   "target": {
+    "epub": {
+      "file": "significa-epub.css"
+    },
     "pagedjs": [
       {
         "trimSize": "8.5x11",
