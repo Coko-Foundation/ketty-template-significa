@@ -1,3 +1,4 @@
+@charset "utf-8";
 @font-face {
   font-family: Signika Negative;
   src: url("/fonts/SignikaNegative-VariableFont_wght.ttf");
@@ -489,7 +490,8 @@ li p {
 
 ul:not(#toc-ol) li::marker {
   color: var(--color-une);
-  content: "â€¢";
+  content: "·";
+  font-weight: 900;
 }
 
 ol:not(#toc-ol) li::marker {
@@ -502,7 +504,7 @@ ul ul {
 }
 
 ul ul li::marker {
-  content: "-";
+  content: "–" !important;
 }
 
 figure {
