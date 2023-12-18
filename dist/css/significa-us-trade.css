@@ -361,6 +361,10 @@ nav li {
   margin-bottom: 8px;
 }
 
+nav li::marker {
+  content: attr(data-item-num) ". ";
+}
+
 nav ol li ol li::marker {
   color: var(--color-paper);
   content: " ";
