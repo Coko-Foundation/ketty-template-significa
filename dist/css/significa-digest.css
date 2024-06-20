@@ -259,6 +259,7 @@ template, [hidden] {
   --color-une: #222;
   --color-deux: #0f0e0f;
   --color-gris: #c4c4c4;
+  --color-trois: #a88c8c;
   --font-size: 10pt;
   --font-lineHeight: 14pt;
   --indent-block: 0;
@@ -357,22 +358,26 @@ nav ol li::marker {
   display: block;
 }
 
+
 nav li {
   margin-bottom: 8px;
+  text-align: left;
 }
-
 nav li::marker {
   content: attr(data-item-num) ". ";
 }
-
-nav ol li ol li::marker {
-  color: var(--color-paper);
-  content: " ";
+nav span.name {
+  width: 35ch;
+  display: inline-flex;
+}
+li.toc-body.toc-level-2.toc-chapter {
+  margin-bottom: 0;
 }
 
 #toc-ol ol {
   margin-top: 6px;
   margin-bottom: 15px;
+  margin-left: 2ch;
 }
 
 html {
@@ -430,7 +435,7 @@ h1, h2, h3 {
   font-family: var(--font-titre);
 }
 
-.chapter header {
+.part header, .chapter header {
   margin: 0 calc(var(--page-margin-left) * -1);
   padding: var(--page-margin-left) var(--page-margin-left);
   break-after: page;
@@ -440,11 +445,15 @@ h1, h2, h3 {
   background: var(--color-paper);
 }
 
-.chapter-number {
+.part-number, .chapter-number {
   font-size: calc(var(--font-size) * 2.5);
 }
 
-.chapter-number:after {
+.part header {
+  text-transform: uppercase;
+}
+
+.part-number:after, .chapter-number:after {
   content: ". ";
   width: 15px;
   height: 15px;
@@ -807,6 +816,32 @@ h1 + p, h2 + p, h3 + p, h4 + p, h5 + p, h6 + p figure + p {
     content: none;
   }
 
+  @bottom-center {
+    content: none;
+    border: none;
+  }
+}
+
+section.part header {
+  break-before: right;
+  page: part 
+}
+@page part {
+  background-color: var(--color-paper);
+  background-size: 22px 22px;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-gris) 0,
+    var(--color-gris) 1px,
+    var(--color-paper) 0,
+    var(--color-paper) 50%
+  );
+  @bottom-right-corner {
+    content: none;
+  }
+  @bottom-left-corner {
+    content: none;
+  }
   @bottom-center {
     content: none;
     border: none;
