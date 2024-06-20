@@ -380,8 +380,7 @@ h1, h2, h3 {
   font-family: Signika Negative;
 }
 
-.chapter header {
-  break-after: page;
+.part header, .chapter header {
   break-before: page;
   margin-top: 0 -83px;
   background: #fff;
@@ -390,11 +389,15 @@ h1, h2, h3 {
   padding: 80px;
 }
 
-.chapter-number {
+.part header h1 {
+  text-transform: uppercase;
+}
+
+.part-number, .chapter-number {
   font-size: 23px;
 }
 
-.chapter-number:after {
+.part-number:after, .chapter-number:after {
   content: ". ";
   width: 15px;
   height: 15px;
