@@ -816,3 +816,13 @@ section.part {
   @bottom-left-corner {content: none;}
   @bottom-center {content: none; border: none;}
 }
+
+code, .code {
+  font-family: "Inconsolata", monospace;
+  line-height: 19px;
+  white-space: pre-wrap;
+  background-color: #eee;
+  padding: 0.1em 0.3em;
+  border-radius: 0.1em;
+  font-size: 9.6px; 
+}
