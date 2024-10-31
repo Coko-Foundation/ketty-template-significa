@@ -22,6 +22,9 @@
         "trimSize": "5.5x8.5",
         "file": "significa-digest.css"
       }
-    ]
+    ],
+    "web": {
+      "file": "significa-web.css"
+    }
   }
 }
