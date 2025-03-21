@@ -660,3 +660,15 @@ ul {
   padding-left: 3ch;
 }
 
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+
+table, td, tr{ 
+  border: 1px solid #c4c4c4; 
+}
+
+td {
+  padding-inline: 5px;
+}
