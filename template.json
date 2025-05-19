@@ -11,6 +11,14 @@
     },
     "pagedjs": [
       {
+        "trimSize": "8.2x11.7",
+        "file": "significa-A4.css"
+      },
+      {
+        "trimSize": "5.8x8.3",
+        "file": "significa-A5.css"
+      },
+      {
         "trimSize": "8.5x11",
         "file": "significa-us-letter.css"
       },
