@@ -402,6 +402,10 @@ li.toc-body.toc-level-2.toc-chapter {
 #toc-ol {
   counter-reset: chapterCounter;
 }
+#toc-ol nav span.name {
+  max-width: 35ch;
+  width: unset;
+}
 
 #toc-ol .toc-unnumbered::marker,
 #toc-ol .toc-part::marker {
@@ -414,6 +418,8 @@ li.toc-body.toc-level-2.toc-chapter {
 #toc-ol .toc-chapter::marker {
   content: counter(chapterCounter) ". ";
 }
+
+
 
 html {
   font-family: var(--font-texte);
