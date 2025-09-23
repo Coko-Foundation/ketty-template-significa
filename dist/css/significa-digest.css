@@ -400,6 +400,22 @@ li.toc-body.toc-level-2.toc-chapter {
   margin-left: 2ch;
 }
 
+#toc-ol {
+  counter-reset: chapterCounter;
+}
+
+#toc-ol .toc-unnumbered::marker,
+#toc-ol .toc-part::marker {
+  content: '';
+}
+
+#toc-ol .toc-chapter {
+  counter-increment: chapterCounter;
+}
+#toc-ol .toc-chapter::marker {
+  content: counter(chapterCounter) ". ";
+}
+
 html {
   font-family: var(--font-texte);
   font-weight: normal;
