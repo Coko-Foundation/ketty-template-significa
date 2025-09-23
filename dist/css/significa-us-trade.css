@@ -402,7 +402,7 @@ li.toc-body.toc-level-2.toc-chapter {
 #toc-ol {
   counter-reset: chapterCounter;
 }
-#toc-ol nav span.name {
+nav #toc-ol span.name {
   max-width: 35ch;
   width: unset;
 }
