@@ -497,7 +497,6 @@ h3 {
   text-transform: uppercase;
 }
 
-.part-number:after,
 .chapter-number:after {
   content: ". ";
   width: 15px;
